@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 26% 14%;
+    --foreground: 0 0% 100%;
+
+    --card: 220 20% 20%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 220 20% 20%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 25 95% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 15% 30%;
+    --muted-foreground: 220 10% 70%;
+
+    --accent: 45 100% 60%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 35%;
+    --input: 220 20% 30%;
+    --ring: 25 95% 65%;
+
+    --radius: 1rem;
+
+    --gradient-start: 25 95% 65%;
+    --gradient-end: 45 100% 60%;
+    
+    --navy: 220 26% 14%;
+    --navy-light: 220 20% 20%;
+    --navy-lighter: 220 20% 25%;
+    
+    --orange: 25 95% 65%;
+    --orange-light: 25 95% 75%;
+    
+    --gold: 45 100% 60%;
+    --gold-light: 45 100% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-poppins;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
